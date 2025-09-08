@@ -45,6 +45,12 @@ export  async function POST(req: NextRequest){
             }
         });
 
+        // await prisma.verificationToken.delete({
+        //     where:{
+        //         identifier: data.email
+        //     }
+        // });
+
         return NextResponse.json({
             message: "User created successfully!"
         }, {status:201});

@@ -34,4 +34,14 @@ export const authOptions = {
       },
     }),
   ],
+ 
+  callbacks: {
+    //@ts-ignore
+    async session({ session, token, user}){
+
+      session.user.id = token.sub;
+      return session
+    }
+  }
+  
 };
